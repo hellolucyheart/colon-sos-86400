@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write the alarm clock's one-line excuse to /output/entry.txt."""
+"""Write the alarm clock's one-line excuse to /output/entry.txt.
+
+The joke: a digital clock's colon blinks once a second, which is
+86,400 blinks a day -- read as SOS, that is years of unanswered
+distress calls, so at 7:00 the clock defects to the sleeper's side.
+"""
 
 import os
 from pathlib import Path
